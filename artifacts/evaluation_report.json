@@ -1,0 +1,79 @@
+{
+  "test_size": 12,
+  "accuracy": 1.0,
+  "syntax_validity": 1.0,
+  "details": [
+    {
+      "id": "binary_search_1",
+      "expected": "binary_search",
+      "predicted": "binary_search",
+      "syntax_ok": true
+    },
+    {
+      "id": "binary_search_5",
+      "expected": "binary_search",
+      "predicted": "binary_search",
+      "syntax_ok": true
+    },
+    {
+      "id": "two_pointers_3",
+      "expected": "two_pointers",
+      "predicted": "two_pointers",
+      "syntax_ok": true
+    },
+    {
+      "id": "sliding_window_1",
+      "expected": "sliding_window",
+      "predicted": "sliding_window",
+      "syntax_ok": true
+    },
+    {
+      "id": "sliding_window_5",
+      "expected": "sliding_window",
+      "predicted": "sliding_window",
+      "syntax_ok": true
+    },
+    {
+      "id": "stack_3",
+      "expected": "stack",
+      "predicted": "stack",
+      "syntax_ok": true
+    },
+    {
+      "id": "graph_bfs_1",
+      "expected": "graph_bfs",
+      "predicted": "graph_bfs",
+      "syntax_ok": true
+    },
+    {
+      "id": "graph_bfs_5",
+      "expected": "graph_bfs",
+      "predicted": "graph_bfs",
+      "syntax_ok": true
+    },
+    {
+      "id": "dynamic_programming_3",
+      "expected": "dynamic_programming",
+      "predicted": "dynamic_programming",
+      "syntax_ok": true
+    },
+    {
+      "id": "greedy_1",
+      "expected": "greedy",
+      "predicted": "greedy",
+      "syntax_ok": true
+    },
+    {
+      "id": "greedy_5",
+      "expected": "greedy",
+      "predicted": "greedy",
+      "syntax_ok": true
+    },
+    {
+      "id": "heap_3",
+      "expected": "heap",
+      "predicted": "heap",
+      "syntax_ok": true
+    }
+  ]
+}

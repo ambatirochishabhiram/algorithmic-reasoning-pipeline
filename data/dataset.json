@@ -1,0 +1,290 @@
+[
+  {
+    "id": "binary_search_1",
+    "label": "binary_search",
+    "prompt": "Solve a binary search problem involving binary search and explain the reasoning in Python",
+    "expected_keywords": "binary search"
+  },
+  {
+    "id": "binary_search_2",
+    "label": "binary_search",
+    "prompt": "Solve a binary search problem involving sorted array and explain the reasoning in Python",
+    "expected_keywords": "sorted array"
+  },
+  {
+    "id": "binary_search_3",
+    "label": "binary_search",
+    "prompt": "Solve a binary search problem involving first true and explain the reasoning in Python",
+    "expected_keywords": "first true"
+  },
+  {
+    "id": "binary_search_4",
+    "label": "binary_search",
+    "prompt": "Solve a binary search problem involving minimum feasible and explain the reasoning in Python",
+    "expected_keywords": "minimum feasible"
+  },
+  {
+    "id": "binary_search_5",
+    "label": "binary_search",
+    "prompt": "Solve a binary search problem involving search space and explain the reasoning in Python",
+    "expected_keywords": "search space"
+  },
+  {
+    "id": "binary_search_6",
+    "label": "binary_search",
+    "prompt": "Solve a binary search problem involving monotonic and explain the reasoning in Python",
+    "expected_keywords": "monotonic"
+  },
+  {
+    "id": "two_pointers_1",
+    "label": "two_pointers",
+    "prompt": "Solve a two pointers problem involving two pointers and explain the reasoning in Python",
+    "expected_keywords": "two pointers"
+  },
+  {
+    "id": "two_pointers_2",
+    "label": "two_pointers",
+    "prompt": "Solve a two pointers problem involving pair sum and explain the reasoning in Python",
+    "expected_keywords": "pair sum"
+  },
+  {
+    "id": "two_pointers_3",
+    "label": "two_pointers",
+    "prompt": "Solve a two pointers problem involving palindrome and explain the reasoning in Python",
+    "expected_keywords": "palindrome"
+  },
+  {
+    "id": "two_pointers_4",
+    "label": "two_pointers",
+    "prompt": "Solve a two pointers problem involving move left and right and explain the reasoning in Python",
+    "expected_keywords": "move left and right"
+  },
+  {
+    "id": "two_pointers_5",
+    "label": "two_pointers",
+    "prompt": "Solve a two pointers problem involving sorted pair and explain the reasoning in Python",
+    "expected_keywords": "sorted pair"
+  },
+  {
+    "id": "two_pointers_6",
+    "label": "two_pointers",
+    "prompt": "Solve a two pointers problem involving window ends and explain the reasoning in Python",
+    "expected_keywords": "window ends"
+  },
+  {
+    "id": "sliding_window_1",
+    "label": "sliding_window",
+    "prompt": "Solve a sliding window problem involving sliding window and explain the reasoning in Python",
+    "expected_keywords": "sliding window"
+  },
+  {
+    "id": "sliding_window_2",
+    "label": "sliding_window",
+    "prompt": "Solve a sliding window problem involving substring and explain the reasoning in Python",
+    "expected_keywords": "substring"
+  },
+  {
+    "id": "sliding_window_3",
+    "label": "sliding_window",
+    "prompt": "Solve a sliding window problem involving contiguous and explain the reasoning in Python",
+    "expected_keywords": "contiguous"
+  },
+  {
+    "id": "sliding_window_4",
+    "label": "sliding_window",
+    "prompt": "Solve a sliding window problem involving expand and shrink and explain the reasoning in Python",
+    "expected_keywords": "expand and shrink"
+  },
+  {
+    "id": "sliding_window_5",
+    "label": "sliding_window",
+    "prompt": "Solve a sliding window problem involving window length and explain the reasoning in Python",
+    "expected_keywords": "window length"
+  },
+  {
+    "id": "sliding_window_6",
+    "label": "sliding_window",
+    "prompt": "Solve a sliding window problem involving frequency map and explain the reasoning in Python",
+    "expected_keywords": "frequency map"
+  },
+  {
+    "id": "stack_1",
+    "label": "stack",
+    "prompt": "Solve a stack problem involving stack and explain the reasoning in Python",
+    "expected_keywords": "stack"
+  },
+  {
+    "id": "stack_2",
+    "label": "stack",
+    "prompt": "Solve a stack problem involving next greater and explain the reasoning in Python",
+    "expected_keywords": "next greater"
+  },
+  {
+    "id": "stack_3",
+    "label": "stack",
+    "prompt": "Solve a stack problem involving parentheses and explain the reasoning in Python",
+    "expected_keywords": "parentheses"
+  },
+  {
+    "id": "stack_4",
+    "label": "stack",
+    "prompt": "Solve a stack problem involving monotonic stack and explain the reasoning in Python",
+    "expected_keywords": "monotonic stack"
+  },
+  {
+    "id": "stack_5",
+    "label": "stack",
+    "prompt": "Solve a stack problem involving undo and explain the reasoning in Python",
+    "expected_keywords": "undo"
+  },
+  {
+    "id": "stack_6",
+    "label": "stack",
+    "prompt": "Solve a stack problem involving balanced brackets and explain the reasoning in Python",
+    "expected_keywords": "balanced brackets"
+  },
+  {
+    "id": "graph_bfs_1",
+    "label": "graph_bfs",
+    "prompt": "Solve a graph bfs problem involving bfs and explain the reasoning in Python",
+    "expected_keywords": "bfs"
+  },
+  {
+    "id": "graph_bfs_2",
+    "label": "graph_bfs",
+    "prompt": "Solve a graph bfs problem involving shortest path unweighted and explain the reasoning in Python",
+    "expected_keywords": "shortest path unweighted"
+  },
+  {
+    "id": "graph_bfs_3",
+    "label": "graph_bfs",
+    "prompt": "Solve a graph bfs problem involving queue and explain the reasoning in Python",
+    "expected_keywords": "queue"
+  },
+  {
+    "id": "graph_bfs_4",
+    "label": "graph_bfs",
+    "prompt": "Solve a graph bfs problem involving level order and explain the reasoning in Python",
+    "expected_keywords": "level order"
+  },
+  {
+    "id": "graph_bfs_5",
+    "label": "graph_bfs",
+    "prompt": "Solve a graph bfs problem involving minimum moves and explain the reasoning in Python",
+    "expected_keywords": "minimum moves"
+  },
+  {
+    "id": "graph_bfs_6",
+    "label": "graph_bfs",
+    "prompt": "Solve a graph bfs problem involving grid distance and explain the reasoning in Python",
+    "expected_keywords": "grid distance"
+  },
+  {
+    "id": "dynamic_programming_1",
+    "label": "dynamic_programming",
+    "prompt": "Solve a dynamic programming problem involving dynamic programming and explain the reasoning in Python",
+    "expected_keywords": "dynamic programming"
+  },
+  {
+    "id": "dynamic_programming_2",
+    "label": "dynamic_programming",
+    "prompt": "Solve a dynamic programming problem involving dp and explain the reasoning in Python",
+    "expected_keywords": "dp"
+  },
+  {
+    "id": "dynamic_programming_3",
+    "label": "dynamic_programming",
+    "prompt": "Solve a dynamic programming problem involving overlapping subproblems and explain the reasoning in Python",
+    "expected_keywords": "overlapping subproblems"
+  },
+  {
+    "id": "dynamic_programming_4",
+    "label": "dynamic_programming",
+    "prompt": "Solve a dynamic programming problem involving memoization and explain the reasoning in Python",
+    "expected_keywords": "memoization"
+  },
+  {
+    "id": "dynamic_programming_5",
+    "label": "dynamic_programming",
+    "prompt": "Solve a dynamic programming problem involving tabulation and explain the reasoning in Python",
+    "expected_keywords": "tabulation"
+  },
+  {
+    "id": "dynamic_programming_6",
+    "label": "dynamic_programming",
+    "prompt": "Solve a dynamic programming problem involving optimal substructure and explain the reasoning in Python",
+    "expected_keywords": "optimal substructure"
+  },
+  {
+    "id": "greedy_1",
+    "label": "greedy",
+    "prompt": "Solve a greedy problem involving greedy and explain the reasoning in Python",
+    "expected_keywords": "greedy"
+  },
+  {
+    "id": "greedy_2",
+    "label": "greedy",
+    "prompt": "Solve a greedy problem involving interval scheduling and explain the reasoning in Python",
+    "expected_keywords": "interval scheduling"
+  },
+  {
+    "id": "greedy_3",
+    "label": "greedy",
+    "prompt": "Solve a greedy problem involving locally optimal and explain the reasoning in Python",
+    "expected_keywords": "locally optimal"
+  },
+  {
+    "id": "greedy_4",
+    "label": "greedy",
+    "prompt": "Solve a greedy problem involving sorted by finish and explain the reasoning in Python",
+    "expected_keywords": "sorted by finish"
+  },
+  {
+    "id": "greedy_5",
+    "label": "greedy",
+    "prompt": "Solve a greedy problem involving minimum arrows and explain the reasoning in Python",
+    "expected_keywords": "minimum arrows"
+  },
+  {
+    "id": "greedy_6",
+    "label": "greedy",
+    "prompt": "Solve a greedy problem involving activity selection and explain the reasoning in Python",
+    "expected_keywords": "activity selection"
+  },
+  {
+    "id": "heap_1",
+    "label": "heap",
+    "prompt": "Solve a heap problem involving heap and explain the reasoning in Python",
+    "expected_keywords": "heap"
+  },
+  {
+    "id": "heap_2",
+    "label": "heap",
+    "prompt": "Solve a heap problem involving top k and explain the reasoning in Python",
+    "expected_keywords": "top k"
+  },
+  {
+    "id": "heap_3",
+    "label": "heap",
+    "prompt": "Solve a heap problem involving priority queue and explain the reasoning in Python",
+    "expected_keywords": "priority queue"
+  },
+  {
+    "id": "heap_4",
+    "label": "heap",
+    "prompt": "Solve a heap problem involving merge k lists and explain the reasoning in Python",
+    "expected_keywords": "merge k lists"
+  },
+  {
+    "id": "heap_5",
+    "label": "heap",
+    "prompt": "Solve a heap problem involving smallest element and explain the reasoning in Python",
+    "expected_keywords": "smallest element"
+  },
+  {
+    "id": "heap_6",
+    "label": "heap",
+    "prompt": "Solve a heap problem involving running median and explain the reasoning in Python",
+    "expected_keywords": "running median"
+  }
+]

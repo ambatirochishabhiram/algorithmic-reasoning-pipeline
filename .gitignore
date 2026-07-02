@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+artifacts/test_model.json
+artifacts/test_report.json

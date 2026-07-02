@@ -1,0 +1,15 @@
+{
+  "base_model": "LLaMA-2 (target configuration)",
+  "demo_model": "Prototype centroid classifier",
+  "quantization_bits": 4,
+  "adapter_rank": 16,
+  "adapter_alpha": 32,
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+  ],
+  "micro_batch_size": 4,
+  "learning_rate": 0.0002
+}
